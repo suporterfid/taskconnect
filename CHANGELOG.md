@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Bump `laravel/framework` 12.64.0 → 12.75.0 (constraint `^12.74`) with its dependencies, for the Laravel advisories published 2026-12-03/04 (incl. GHSA-c25c-x5r7-2v5m and GHSA-8h64-cpq2-9h2g, both fixed in 12.74.0)
+- Bump `vue-i18n` 9.14.5 → 11.4.25 (and `@intlify/*` to 11.4.25): the 9.x line has no patched release for GHSA-9qc3-h48f-7h96, GHSA-786j-gfwp-vhm5, GHSA-83rm-6c8r-g728, GHSA-mp7h-j8pr-w35w and GHSA-8rc2-428q-7ww3
+
 ## [1.3.0] — 2026-07-23
 
 ### Added
